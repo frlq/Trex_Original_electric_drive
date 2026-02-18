@@ -1,0 +1,310 @@
+{
+  "activeCamera": "a608ddd9-9379-464d-966f-5d8d8674c83c",
+  "objects": {
+    "729478ae-d067-4e0c-a753-66c2e9efb625": {
+      "components": {},
+      "id": "729478ae-d067-4e0c-a753-66c2e9efb625",
+      "name": "Duck",
+      "position": [
+        0,
+        -0.5418340472071088,
+        -0.224330677757777
+      ],
+      "rotation": [
+        0,
+        0.38977817596690006,
+        0,
+        0.9209087759055814
+      ],
+      "scale": [
+        4.000000000000001,
+        4,
+        4.000000000000001
+      ],
+      "order": 3.2939457219426815,
+      "shadow": {
+        "castShadow": true,
+        "receiveShadow": false
+      },
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/Stevie.glb"
+        },
+        "animationClip": "*",
+        "loop": true
+      },
+      "parentId": "f66f16c2-fd5f-4f66-9c98-6fe83da923e4"
+    },
+    "a608ddd9-9379-464d-966f-5d8d8674c83c": {
+      "camera": {
+        "type": "perspective",
+        "xr": {
+          "desktop": "3D",
+          "xrCameraType": "world",
+          "headset": "AR",
+          "phone": "AR",
+          "world": {
+            "enableVps": true
+          }
+        },
+        "farClip": 2000
+      },
+      "components": {},
+      "geometry": null,
+      "id": "a608ddd9-9379-464d-966f-5d8d8674c83c",
+      "material": null,
+      "name": "Camera",
+      "position": [
+        0,
+        5.568729579779443,
+        6.820029855918676
+      ],
+      "rotation": [
+        -1.8412919444518387e-17,
+        0.9537169517857893,
+        -0.30070579621354565,
+        -5.839832572618051e-17
+      ],
+      "scale": [
+        0.9999998646558023,
+        0.9999999931513284,
+        0.9999998715044741
+      ],
+      "order": 0.13459868088208005
+    },
+    "ac1989e3-3b71-49e2-a05f-e682aeb18c36": {
+      "components": {},
+      "geometry": null,
+      "id": "ac1989e3-3b71-49e2-a05f-e682aeb18c36",
+      "light": {
+        "intensity": 1,
+        "type": "directional"
+      },
+      "material": null,
+      "name": "Directional Light",
+      "position": [
+        20,
+        20,
+        10
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "order": 0.45189802132312007
+    },
+    "b07a0122-ef08-4dbf-be72-9da7d9c365c2": {
+      "id": "b07a0122-ef08-4dbf-be72-9da7d9c365c2",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        -0.7071067811865475,
+        0,
+        0,
+        0.7071067811865476
+      ],
+      "scale": [
+        1000,
+        1000,
+        1
+      ],
+      "geometry": {
+        "type": "plane",
+        "width": 1,
+        "height": 1
+      },
+      "material": {
+        "type": "shadow",
+        "color": "#000000",
+        "textureSrc": "",
+        "roughness": 0.5,
+        "metalness": 0.5,
+        "opacity": 0.4,
+        "emissiveIntensity": 0,
+        "roughnessMap": "",
+        "metalnessMap": "",
+        "opacityMap": "",
+        "emissiveMap": "",
+        "emissiveColor": "#ffffff",
+        "side": "front",
+        "blending": "normal",
+        "repeatX": 1,
+        "repeatY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "depthTest": true,
+        "depthWrite": true,
+        "wireframe": false,
+        "forceTransparent": false
+      },
+      "components": {},
+      "name": "Ground Plane",
+      "collider": {
+        "geometry": {
+          "type": "box",
+          "depth": 1,
+          "height": 1,
+          "width": 1
+        }
+      },
+      "order": 0.6954121333079863,
+      "shadow": {
+        "receiveShadow": true,
+        "castShadow": false
+      }
+    },
+    "bdff1a1f-819f-4cff-8813-86951e99fe9f": {
+      "components": {},
+      "geometry": null,
+      "id": "bdff1a1f-819f-4cff-8813-86951e99fe9f",
+      "light": {
+        "type": "ambient",
+        "color": "#fbffc2"
+      },
+      "material": null,
+      "name": "Ambient Light",
+      "position": [
+        10,
+        5,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0.8550109923560748,
+        0.5186098754847234
+      ],
+      "scale": [
+        0.9999999999999999,
+        0.9999999999999999,
+        1
+      ],
+      "order": 0.32586947453053317
+    },
+    "f66f16c2-fd5f-4f66-9c98-6fe83da923e4": {
+      "id": "f66f16c2-fd5f-4f66-9c98-6fe83da923e4",
+      "position": [
+        0,
+        1.54,
+        -1.949437308846029
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        7,
+        7,
+        7
+      ],
+      "components": {
+        "65f53b47-b2fc-47f5-bacd-94bb7f063677": {
+          "id": "65f53b47-b2fc-47f5-bacd-94bb7f063677",
+          "name": "Draggable",
+          "parameters": {
+            "camera": {
+              "type": "entity",
+              "id": "a608ddd9-9379-464d-966f-5d8d8674c83c"
+            }
+          }
+        }
+      },
+      "name": "DraggableCollider",
+      "collider": {
+        "geometry": {
+          "type": "box",
+          "depth": 1,
+          "height": 1,
+          "width": 1
+        },
+        "mass": 1
+      },
+      "order": 1.13459868088208
+    },
+    "268ca95d-a2d2-4689-8b79-1e5fac76450f": {
+      "components": {},
+      "id": "268ca95d-a2d2-4689-8b79-1e5fac76450f",
+      "name": "Duck (1)",
+      "position": [
+        -0.2962717981057246,
+        0.0512126833872113,
+        0.25896775221321017
+      ],
+      "rotation": [
+        0,
+        0.38977817596690006,
+        0,
+        0.9209087759055814
+      ],
+      "scale": [
+        0.5000000000000002,
+        0.5,
+        0.5000000000000002
+      ],
+      "order": 3.453292763003283,
+      "shadow": {
+        "castShadow": true
+      },
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/bird_1.glb"
+        },
+        "animationClip": "*",
+        "loop": true
+      },
+      "parentId": "f66f16c2-fd5f-4f66-9c98-6fe83da923e4"
+    },
+    "6c127879-df06-4c31-aace-9cb610de32aa": {
+      "id": "6c127879-df06-4c31-aace-9cb610de32aa",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "components": {},
+      "audio": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/Ladybird_Electric_VO.mp3"
+        },
+        "loop": true
+      },
+      "name": "Ladybird_Electric_VO.mp3"
+    }
+  },
+  "sky": {
+    "type": "none"
+  },
+  "inputs": {
+    "default": []
+  },
+  "activeMap": "default",
+  "historyVersion": "m9rxrkb5"
+}
